@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/Plack-App-Vhost.svg?branch=master)](https://travis-ci.org/karupanerura/Plack-App-Vhost)
+[![Actions Status](https://github.com/karupanerura/Plack-App-Vhost/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Plack-App-Vhost/actions)
 # NAME
 
 Plack::App::Vhost - Simple virtual host implementation on Plack.
